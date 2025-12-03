@@ -97,7 +97,7 @@ python train.py
 ### Connecting to PACE
 ```bash
 # Connect via SSH (requires VPN or eduroam)
-ssh YOUR_USERNAME@login-ice.pace.gatech.edu
+ssh zbuchholz3@login-ice.pace.gatech.edu
 ```
 
 ### Checking Available Resources
@@ -118,16 +118,16 @@ nvidia-smi
 # Transfer project to PACE
 rsync -avz --progress --exclude-from='./Workshop1-IntroMl/.rsyncignore' \
   Workshop1-IntroML/ \
-  YOUR_USERNAME@login-ice.pace.gatech.edu:~/Workshop1-IntroML/
+  zbuchholz3@login-ice.pace.gatech.edu:~/Workshop1-IntroML/
 
 # Download trained weights from PACE
 rsync -avz --progress \
-  YOUR_USERNAME@login-ice.pace.gatech.edu:~/Workshop1-IntroML/src/cifar_cnn.pth \
+  zbuchholz3@login-ice.pace.gatech.edu:~/Workshop1-IntroML/src/cifar_cnn.pth \
   ./Workshop1-IntroML/src/
 
 # Download pipeline weights (all stages)
 rsync -avz --progress \
-  "YOUR_USERNAME@login-ice.pace.gatech.edu:~/Workshop1-IntroML/src/cifar_cnn.pth.stage*.pth" \
+  "zbuchholz3@login-ice.pace.gatech.edu:~/Workshop1-IntroML/src/cifar_cnn.pth.stage*.pth" \
   ./Workshop1-IntroML/src/
 ```
 
@@ -263,7 +263,7 @@ python inference.py
 1. Download weights from PACE:
 ```bash
 rsync -avz --progress \
-  YOUR_USERNAME@login-ice.pace.gatech.edu:~/Workshop1-IntroML/src/cifar_cnn.pth \
+  zbuchholz3@login-ice.pace.gatech.edu:~/Workshop1-IntroML/src/cifar_cnn.pth \
   ./src/
 ```
 
